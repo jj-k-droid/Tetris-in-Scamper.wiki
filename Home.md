@@ -1,1 +1,1 @@
-Welcome to the Tetris-for-Scamper wiki!
+### Simple Wiki
